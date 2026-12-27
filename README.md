@@ -1,54 +1,18 @@
-# ATB.dev — Aba Terhide Barnabas
+# Barnabas Aba | Barnz D Tek Guy
 
-Personal portfolio. Single static `index.html`, no build step, no dependencies
-beyond Google Fonts.
+[Public portfolio](https://barnabasdev.vercel.app/)
 
-## Run it
+This is a static site. Vercel serves the repository root on the production branch main. No build step or environment configuration is required. Open index.html locally or use a static HTTP server from the project root.
 
-Open `index.html` in a browser. That's it.
+## Updating content
 
-## Deploy
+- Edit index.html for the headline, contact details, form fields, project cards and dialogs. Keep private source code and real attendance data out of the public repository.
+- portfolio.css defines the colour palette, local typefaces, layout and responsive navigation. portfolio.js manages filters, dialogs and the fictional check-in demo.
+- The contact form uses FormSubmit. It may require recipient activation. Check delivery after changing the email address. WhatsApp and direct email are independent contact options.
+- The assistant runs on its own site. Check its link and the public Beta Property link when updating projects.
+- The solaris folder contains an interactive excerpt of [SOLARIS](https://github.com/barnzdtekguy/SOLARIS). Its Three.js dependency loads only on that page. Keep the bundled licence with the library.
+- assets/share.jpg is the 1200 × 630 social preview. assets/portrait.webp is the studio portrait. assets/abuja.webp comes from the Beta Property project. Font licences are in assets.
 
-Vercel, Netlify or Cloudflare Pages — point them at this repo, no build command,
-output directory is the root.
+## Release checks
 
-## What's in here
-
-```
-index.html              the whole site
-image/aba-barnabas.jpg  portrait (compressed from the original 1.9MB PNG to 74KB)
-```
-
-## Editing
-
-**Projects** live in `<section id="work">`. Copy one `<article class="card">`,
-change the text, and set `data-cat` to `platform`, `ai` or `web` so the filter
-buttons pick it up.
-
-**The live bot panel** is `<section id="assistant">`. It does not load the
-iframe until someone clicks *Start Chatting* — that keeps the page fast and
-means the panel can never sit blank while a third-party frame negotiates. The
-URL is in one place, `BOT_URL` at the bottom of the script.
-
-**Colours** are CSS custom properties at the top of the `<style>` block — the
-same TΞK GÜY palette as the Facebook profile, cover and reel covers:
-
-```
---cy  #22E8FF   cyan
---mg  #FF2AA0   magenta
---ground #06070C
-```
-
-Change them there and the whole site follows.
-
-**The contact form** posts to FormSubmit. The first submission sends a
-confirmation email to `ababarnz@gmail.com` that you must click once — after
-that it just works. Swap the `action` if you move to another handler.
-
-## Notes
-
-- No graphic design section — this positions as a developer and AI automation
-  engineer, nothing else.
-- Everything respects `prefers-reduced-motion`.
-- The portrait uses `aspect-ratio` + `object-fit`, so replacing the image with a
-  different crop won't break the layout.
+Test the mobile menu, keyboard focus, filters, examples, email and WhatsApp links, and direct opening of the SOLARIS scene. Check public project links while signed out. Use fictional data when testing forms and examples.
