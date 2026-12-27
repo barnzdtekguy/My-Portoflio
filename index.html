@@ -18,7 +18,9 @@
 <meta property="og:image:alt" content="Barnabas Aba, Full-Stack Web Developer and AI Automation Engineer">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="motion.css">
 <script src="portfolio.js" defer></script>
+<script src="motion.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Barnabas Aba","alternateName":"Barnz D Tek Guy","url":"https://barnabasdev.vercel.app/","image":"https://barnabasdev.vercel.app/assets/portrait.webp","jobTitle":"Full-Stack Web Developer & AI Automation Engineer","sameAs":["https://github.com/barnzdtekguy","https://www.linkedin.com/in/barnabas-aba-152843290/","https://www.instagram.com/barnz_d_tekguy/","https://x.com/AbaBarnz","https://www.facebook.com/BarnzFx/"]}</script>
 </head>
 <body id="top">
@@ -29,11 +31,16 @@
 <header><div class="wrap bar">
 <a class="brand" href="#top"><img src="assets/emblem.webp" width="48" height="48" alt="">Barnz D Tek Guy</a>
 <nav aria-label="Main" id="menu"><a href="#top" aria-current="location">Home</a><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a></nav>
+<div class="header-actions">
+<button hidden id="motion" type="button" aria-label="Pause animations" title="Pause animations">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="m7 4 12 8-12 8Z"/></svg>
+</button>
 <a class="btn small" href="#contact">Let’s talk <svg><use href="#up"/></svg></a>
+</div>
 <button id="toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
 </div></header>
 <main id="main">
-<section class="hero"><div class="wrap intro">
+<section class="hero"><canvas id="tide" aria-hidden="true"></canvas><div class="wrap intro">
 <div class="copy">
 <div class="available"><i></i> Available for new projects</div>
 <h1>Barnabas Aba<span>.</span></h1>
@@ -44,7 +51,10 @@
 <a href="https://github.com/barnzdtekguy" aria-label="GitHub"><svg><use href="#github"/></svg></a>
 <a href="https://www.linkedin.com/in/barnabas-aba-152843290/" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a></div>
 </div>
-<div class="portrait"><div class="orbit"></div><img class="face" src="assets/portrait.webp" alt="Barnabas Aba" width="960" height="960" fetchpriority="high"><img class="glass" src="assets/emblem.webp" width="440" height="440" alt=""></div>
+<div class="portrait">
+<div class="orbit" aria-hidden="true"><i></i></div>
+<div class="outer-track" aria-hidden="true"></div>
+<img class="face" src="assets/portrait.webp" alt="Barnabas Aba" width="960" height="960" fetchpriority="high"><img class="glass" src="assets/emblem.webp" width="440" height="440" alt=""></div>
 </div></section>
 <section class="block wrap" id="work">
 <div class="kicker">Portfolio</div>

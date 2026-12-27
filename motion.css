@@ -1,0 +1,86 @@
+/* The default layout remains visible without scripts or animation. */
+.header-actions{display:flex;align-items:center;gap:18px}
+#motion{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid #33446a;background:#0a1430;color:#b1dafa;flex-shrink:0}
+#motion svg{width:17px;height:17px}
+#motion:hover{background:#17336c;color:white;border-color:var(--cyan)}
+#motion .play{fill:currentColor}
+#motion .pause{stroke-width:3.7}
+.motion #motion .play,html:not(.motion) #motion .pause{display:none}
+@media(max-width:800px){.header-actions{margin-left:auto;gap:10px}}
+@media(max-width:395px){.bar{gap:6px}.header-actions{gap:6px}.bar .btn{padding:0 10px}.bar .btn svg{display:none}#motion{width:34px;height:34px}.brand{font-size:16px}.brand img{width:31px;height:31px}}
+@media(max-width:348px){.brand{font-size:14px;gap:3px}.brand img{width:25px;height:25px}.bar .btn{font-size:12px;padding:0 7px}#toggle{width:26px}.bar.wrap{width:95%}}
+#tide{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:none}
+.motion #tide{display:block}
+.motion .hero.has-tide:before{display:none}
+.motion{--ease:cubic-bezier(.21,.85,.25,1)}
+.motion header:after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:2px;transform:scaleX(var(--read,0));transform-origin:left;background:linear-gradient(90deg,#1d50ff,#66ebff);box-shadow:0 0 14px #33bfff}
+.motion .orbit i,.motion .outer-track{position:absolute;border-radius:50%}
+.motion .orbit i{inset:-1px;background:conic-gradient(from 90deg,transparent 72%,#228aff 93%,#a3ffff);mask:radial-gradient(closest-side,transparent calc(100% - 2px),#000 calc(100% - 1px))}
+.motion .orbit:after{top:calc(50% - 5px)}
+.motion .orbit{animation:loop 14s linear infinite}
+.motion .outer-track{inset:-10.65%;animation:loop 21s -8s linear infinite reverse}
+.motion .outer-track:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 90deg,#66dcff 0deg,#3474ff 17deg,transparent 85deg);mask:radial-gradient(closest-side,transparent calc(100% - 1.8px),#000 100%)}
+.motion .outer-track:after{content:"";position:absolute;top:calc(50% - 3px);right:-2px;width:6px;height:6px;background:white;box-shadow:0 0 7px 3px #478fff;border-radius:50%}
+.motion .glass{animation:float-code 5.3s infinite ease-in-out;translate:var(--mx,0px) var(--my,0px);transition:translate .55s var(--ease)}
+.motion .available i{position:relative}
+.motion .available i:after{content:"";position:absolute;inset:-3px;border-radius:100%;border:1px solid #72ffd2;animation:ping 2.5s ease-out infinite}
+.motion .role span{background-image:linear-gradient(105deg,#55deff 0%,#6194ff 33%,#68e4ff 52%,#dafaff 58%,#5995ff 73%,#55deff 100%);background-size:250% 100%;animation:prism 7s ease-in-out infinite alternate}
+.motion .asleep,.motion .asleep *,.motion .asleep *:after,.motion .asleep *:before{animation-play-state:paused!important}
+.motion .btn{position:relative;overflow:hidden}
+.motion .btn svg,.motion .meta a svg{transition:transform .35s var(--ease)}
+.motion .btn:hover svg{transform:translate(3px,-3px)}
+.motion .actions .btn:nth-child(2):hover svg{transform:translateY(4px)}
+.motion .btn.primary:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 33%,#e1fdff55 49%,transparent 65%);transform:translateX(-110%);pointer-events:none}
+.motion .btn.primary:is(:hover,:focus-visible):before{animation:sheen .85s ease-out}
+.motion .meta a:hover svg{transform:translateY(-3px) scale(1.12)}
+.motion .brand:hover img{animation:rock .6s ease}
+.motion .filters button:active,.motion .btn:active{transform:scale(.96)}
+.motion .filters button{transition:background .28s,box-shadow .3s,color .3s,transform .18s}
+.motion article{transition:box-shadow .4s,border-color .4s}
+.motion article:is(:hover,:focus-within){border-color:#4479d7;box-shadow:0 15px 54px #001c6052}
+.motion .sun:before,.motion .sun:after{content:"";position:absolute;background:white;width:16%;height:1px;border-radius:100%;background:linear-gradient(90deg,transparent,#a3d7ff);box-shadow:0 0 7px #659aff;top:0;left:20%;animation:meteor 5.3s linear infinite}
+.motion .sun:after{left:54%;top:6%;animation-delay:-2.6s}
+.motion .sphere{animation:sunrise 6s ease-in-out infinite alternate}
+.motion .mini-site,.motion .board{transition:transform .7s var(--ease)}
+.motion .progress i{transform-origin:left}
+.motion .mini-site{transform-origin:center bottom}
+.motion .mini-site .realty-body{position:relative}
+.motion .mini-site .realty-body:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 38%,#fff3 50%,transparent 62%);transform:translateX(-110%)}
+.motion .travelling .realty-body:after{animation:sheen 1.4s .4s both}
+.motion .mini-site.travelling{animation:arrive .85s var(--ease)}
+.motion .travelling .progress i{animation:fill-bar 1.55s .18s var(--ease) backwards}
+.motion .travelling .bubble{animation:message .65s var(--ease) backwards}
+.motion .travelling .bubble:nth-child(2){animation-delay:.7s;transform-origin:0 100%}
+.motion .travelling .bubble:nth-child(3){animation-delay:1.42s}
+.motion .bubble{transform-origin:100% 100%}
+.motion .travelling .sphere{animation:rise 1.2s var(--ease),sunrise 6s 1.2s infinite alternate ease-in-out}
+.motion details[open] p,.motion nav.open{animation:unfold .44s var(--ease)}
+.motion details[open] summary:after{animation:rock .45s var(--ease)}
+.motion dialog[open]{animation:pop .38s var(--ease)}
+.motion dialog[open]::backdrop{animation:fade .25s ease}
+.motion #roster button:disabled:after{animation:message .45s var(--ease)}
+.motion .links a,.motion .links button,.motion footer a{transition:translate .3s var(--ease),color .25s}
+.motion .links :hover,.motion footer a:hover{translate:0 -2px}
+@media(hover:hover) and (pointer:fine){
+ .motion article:hover .mini-site{transform:scale(1.06)}
+ .motion article:hover .board{transform:translateY(-3%) rotate(-1.5deg) scale(1.03)}
+}
+@keyframes loop{from{transform:rotate(-26deg)}to{transform:rotate(334deg)}}
+@keyframes float-code{0%,100%{transform:translateY(3%) rotate(-12deg)}50%{transform:translateY(-8%) rotate(-2deg)}}
+@keyframes ping{0%{opacity:.9;transform:scale(.65)}75%,100%{opacity:0;transform:scale(2.3)}}
+@keyframes prism{0%,14%{background-position:0% 50%}86%,100%{background-position:100% 50%}}
+@keyframes meteor{0%{opacity:0;transform:translate(-120%,-2cqw) rotate(32deg)}6%{opacity:1}17%,100%{opacity:0;transform:translate(220%,32cqw) rotate(32deg)}}
+@keyframes rise{from{translate:0 40%;opacity:.45}to{translate:0 0;opacity:1}}
+@keyframes sunrise{from{transform:translateY(0)}to{transform:translateY(-9%)}}
+@keyframes sheen{from{transform:translateX(-108%)}to{transform:translateX(108%)}}
+@keyframes arrive{from{transform:perspective(700px) translateY(32%) rotateX(13deg);opacity:.3}}
+@keyframes fill-bar{from{transform:scaleX(0)}}
+@keyframes message{0%{transform:translateY(13px) scale(.79);opacity:0}65%{transform:translateY(0) scale(1.035);opacity:1}100%{transform:scale(1)}}
+@keyframes unfold{from{opacity:.15;transform:translateY(-9px)}}
+@keyframes fade{from{opacity:0}}
+@keyframes pop{from{transform:translateY(18px) scale(.96);opacity:0}}
+@keyframes rock{0%{transform:rotate(-12deg)}50%{transform:rotate(14deg) scale(1.1)}100%{transform:rotate(0)}}
+html:not(.motion){scroll-behavior:auto}
+html:not(.motion) *,html:not(.motion) *:before,html:not(.motion) *:after{transition:none!important}
+html:not(.motion) .btn:hover{transform:none}
+

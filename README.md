@@ -13,6 +13,10 @@ This is a static site. Vercel serves the repository root on the production branc
 - The solaris folder contains an interactive excerpt of [SOLARIS](https://github.com/barnzdtekguy/SOLARIS). Its Three.js dependency loads only on that page. Keep the bundled licence with the library.
 - assets/share.jpg is the 1200 × 630 social preview. assets/portrait.webp is the studio portrait. assets/abuja.webp comes from the Beta Property project. Font licences are in assets.
 
+## Motion
+
+motion.css and motion.js provide the animated hero, scroll reveals and project preview sequences. No additional libraries are required. The header control remembers the motion preference on this browser. The system reduced-motion setting takes priority on load. The SOLARIS scene has its own playback controls.
+
 ## Release checks
 
 Test the mobile menu, keyboard focus, filters, examples, email and WhatsApp links, and direct opening of the SOLARIS scene. Check public project links while signed out. Use fictional data when testing forms and examples.
