@@ -127,6 +127,10 @@ textarea{resize:vertical}
 form small{margin-top:16px}
 footer,footer>div{gap:20px;flex-wrap:wrap;justify-content:space-between;color:var(--ink);font-size:14px}
 footer{padding-block:37px}
+.social-links{justify-content:flex-start;gap:6px}
+.social-links a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid #30405f;border-radius:50%;color:#c7d4ea}
+.social-links a svg{width:18px;height:18px}
+.social-links a:hover{text-decoration:none;border-color:var(--cyan);color:var(--cyan);background:#0f2049}
 dialog{max-width:min(92vw,540px);max-height:88dvh;padding:clamp(22px,4vw,44px);background:#0b142f;color:var(--white);border:1px solid #304578;border-radius:18px}
 dialog::backdrop{background:#010414c9;backdrop-filter:blur(6px)}
 body:has(dialog[open]){overflow:hidden}
