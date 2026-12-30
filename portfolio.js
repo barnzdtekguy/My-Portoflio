@@ -36,10 +36,6 @@ all('dialog').forEach(d=>{
   });
 });
 all('[data-dialog]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.dialog).showModal());
-const people=all('#roster button');
-function recount(){ $('#count').textContent = people.filter(b=>b.disabled).length+' of '+people.length+' checked in' }
-people.forEach(b=>b.onclick=()=>{b.disabled=true;recount()});
-$('#reset').onclick=()=>{people.forEach(b=>b.disabled=false);recount()};
 $('form').addEventListener('input', e=>{
   if(e.target.matches('textarea,input[name="name"]')) e.target.setCustomValidity(e.target.value.trim() ? '' : 'Please enter some text.');
 });

@@ -41,14 +41,6 @@
 .motion .sun:before,.motion .sun:after{content:"";position:absolute;background:white;width:16%;height:1px;border-radius:100%;background:linear-gradient(90deg,transparent,#a3d7ff);box-shadow:0 0 7px #659aff;top:0;left:20%;animation:meteor 5.3s linear infinite}
 .motion .sun:after{left:54%;top:6%;animation-delay:-2.6s}
 .motion .sphere{animation:sunrise 6s ease-in-out infinite alternate}
-.motion .mini-site,.motion .board{transition:transform .7s var(--ease)}
-.motion .progress i{transform-origin:left}
-.motion .mini-site{transform-origin:center bottom}
-.motion .mini-site .realty-body{position:relative}
-.motion .mini-site .realty-body:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 38%,#fff3 50%,transparent 62%);transform:translateX(-110%)}
-.motion .travelling .realty-body:after{animation:sheen 1.4s .4s both}
-.motion .mini-site.travelling{animation:arrive .85s var(--ease)}
-.motion .travelling .progress i{animation:fill-bar 1.55s .18s var(--ease) backwards}
 .motion .travelling .bubble{animation:message .65s var(--ease) backwards}
 .motion .travelling .bubble:nth-child(2){animation-delay:.7s;transform-origin:0 100%}
 .motion .travelling .bubble:nth-child(3){animation-delay:1.42s}
@@ -58,13 +50,10 @@
 .motion details[open] summary:after{animation:rock .45s var(--ease)}
 .motion dialog[open]{animation:pop .38s var(--ease)}
 .motion dialog[open]::backdrop{animation:fade .25s ease}
-.motion #roster button:disabled:after{animation:message .45s var(--ease)}
 .motion .links a,.motion .links button,.motion footer a{transition:translate .3s var(--ease),color .25s}
 .motion .links :hover,.motion footer a:hover{translate:0 -2px}
-@media(hover:hover) and (pointer:fine){
- .motion article:hover .mini-site{transform:scale(1.06)}
- .motion article:hover .board{transform:translateY(-3%) rotate(-1.5deg) scale(1.03)}
-}
+.motion .homepage{transition:box-shadow .35s var(--ease)}
+.motion .homepage:hover{box-shadow:0 0 25px #0049db55}
 @keyframes loop{from{transform:rotate(-26deg)}to{transform:rotate(334deg)}}
 @keyframes float-code{0%,100%{transform:translateY(3%) rotate(-12deg)}50%{transform:translateY(-8%) rotate(-2deg)}}
 @keyframes ping{0%{opacity:.9;transform:scale(.65)}75%,100%{opacity:0;transform:scale(2.3)}}
@@ -73,8 +62,6 @@
 @keyframes rise{from{translate:0 40%;opacity:.45}to{translate:0 0;opacity:1}}
 @keyframes sunrise{from{transform:translateY(0)}to{transform:translateY(-9%)}}
 @keyframes sheen{from{transform:translateX(-108%)}to{transform:translateX(108%)}}
-@keyframes arrive{from{transform:perspective(700px) translateY(32%) rotateX(13deg);opacity:.3}}
-@keyframes fill-bar{from{transform:scaleX(0)}}
 @keyframes message{0%{transform:translateY(13px) scale(.79);opacity:0}65%{transform:translateY(0) scale(1.035);opacity:1}100%{transform:scale(1)}}
 @keyframes unfold{from{opacity:.15;transform:translateY(-9px)}}
 @keyframes fade{from{opacity:0}}

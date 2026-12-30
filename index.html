@@ -62,21 +62,45 @@
 <section class="block wrap" id="work">
 <div class="kicker">Portfolio</div>
 <div class="heading"><h2>Selected work<span>.</span></h2><div class="filters" aria-label="Filter projects" role="group">
-<button data-filter="all" aria-pressed="true">All work</button><button data-filter="web" aria-pressed="false">Web apps</button><button data-filter="ai" aria-pressed="false">AI automation</button></div></div>
+<button data-filter="all" aria-pressed="true">All work</button><button data-filter="web" aria-pressed="false">Web</button><button data-filter="ai" aria-pressed="false">AI automation</button></div></div>
 <div class="grid">
-<article data-kind="web">
-<div class="art realty" aria-hidden="true"><div class="mini-site"><div class="mini-bar">BETA <span>PROPERTY</span><small>Properties　 About　 Services</small></div><div class="realty-body"><small>LAGOS &amp; ABUJA</small><strong>Find your place.<br>Pay zero agency fee.</strong></div></div></div>
-<div class="info"><div class="label">Real estate · Web platform</div><h3>Beta Marketing Nigeria</h3>
-<p>Buyers can explore properties and contact the team. Realtors get referral links, and administrators can trace enquiries and commissions back to each agent.</p>
-<div class="links"><a href="https://www.betamarketingnigerialtd.com/">Visit Beta Property ↗</a><button data-dialog="beta">Project details</button></div></div></article>
+<article data-kind="web" id="salem">
+  <a class="art homepage" href="https://salemafrica.org/" target="_blank" rel="noopener" aria-label="Visit Salem Africa (opens in a new tab)">
+    <img src="assets/salem-homepage.png" width="1440" height="840" loading="lazy" decoding="async" alt="Salem International Christian Centre homepage with the congregation and the words “Raising God an army.”">
+  </a>
+  <div class="info">
+    <div class="label">Church website · Lekki, Lagos</div>
+    <h3>Salem International Christian Centre</h3>
+    <p>I built Salem’s website so visitors can plan a visit, watch messages online and find upcoming church events.</p>
+    <div class="links"><a href="https://salemafrica.org/" target="_blank" rel="noopener">Visit Salem Africa ↗</a><a href="assets/salem-homepage.png" target="_blank" rel="noopener" aria-label="View full screenshot of Salem International Christian Centre">View screenshot ↗</a></div>
+  </div>
+</article>
+<article data-kind="web" id="beta">
+  <a class="art homepage" href="https://www.betamarketingnigerialtd.com/" target="_blank" rel="noopener" aria-label="Visit Beta Property (opens in a new tab)">
+    <img src="assets/beta-homepage.png" width="1440" height="840" loading="lazy" decoding="async" alt="Beta Property homepage showing the Abuja skyline and the property search">
+  </a>
+  <div class="info">
+    <div class="label">Real estate · Lagos &amp; Abuja</div>
+    <h3>Beta Property</h3>
+    <p>I built a website where buyers and renters can filter listings by location, property type and budget. Realtors can also register online.</p>
+    <div class="links"><a href="https://www.betamarketingnigerialtd.com/" target="_blank" rel="noopener">Visit Beta Property ↗</a><a href="assets/beta-homepage.png" target="_blank" rel="noopener" aria-label="View full screenshot of Beta Property">View screenshot ↗</a></div>
+  </div>
+</article>
+<article data-kind="web" id="admin">
+  <a class="art homepage" href="https://salemafricaadmin.org/" target="_blank" rel="noopener" aria-label="Visit Salem Admin (opens in a new tab)">
+    <img src="assets/admin-homepage.png" width="1440" height="840" loading="lazy" decoding="async" alt="Public landing page for Salem International Christian Centre’s administrative portal">
+  </a>
+  <div class="info">
+    <div class="label">Administration · Love Revolution App</div>
+    <h3>Salem Admin</h3>
+    <p>I built the administrative portal for Salem International Christian Centre. It brings member records, departments, events and pastoral follow-up together.</p>
+    <div class="links"><a href="https://salemafricaadmin.org/" target="_blank" rel="noopener">Visit Salem Admin ↗</a><a href="assets/admin-homepage.png" target="_blank" rel="noopener" aria-label="View full screenshot of Salem Admin">View screenshot ↗</a></div>
+  </div>
+</article>
 <article data-kind="ai" id="assistant">
 <div class="art chat" aria-hidden="true"><div class="bubble dark">Can I speak to someone about a website?</div><div class="bubble light">Of course. What kind of website do you have in mind?</div><div class="bubble dark">A booking site for my salon.</div><small>Example conversation</small></div>
 <div class="info"><div class="label">AI automation · Customer support</div><h3>Customer enquiry assistant</h3>
 <p>One assistant answers routine questions across WhatsApp, Messenger and the web. When a customer needs help from a person, the assistant steps aside.</p><div class="links"><a href="https://barnz-autoresponder.ababarnz.workers.dev/chat/barnz" target="_blank" rel="noopener">Chat with my assistant ↗</a><button data-dialog="bot">How it works</button></div></div></article>
-<article data-kind="web">
-<div class="art attendance" aria-hidden="true"><div class="board"><small>SICC　 /　 ATTENDANCE</small><strong>Sunday check-in</strong><div class="progress"><i></i></div><div class="nums">24 checked in <span>6 expected</span></div><small>Sample data</small></div></div>
-<div class="info"><div class="label">Operations · Internal platform</div><h3>Salem church administration</h3>
-<p>I built a member portal with attendance reports and QR check-in for a 32-day programme. Staff access depends on each person’s role.</p><div class="links"><button data-dialog="check">Try sample check-in ↗</button></div></div></article>
 <article data-kind="web">
 <div class="art sun" aria-hidden="true"><div class="sphere"></div><strong>SOLARIS</strong></div>
 <div class="info"><div class="label">Interactive web · Concept</div><h3>SOLARIS</h3>
@@ -107,9 +131,6 @@
 </form></div></section>
 </main>
 <footer class="wrap"><span>© <span id="year"></span> Barnabas Aba</span><div class="social-links" aria-label="Social media"><a href="https://www.linkedin.com/in/barnabas-aba-152843290/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a><a href="https://github.com/barnzdtekguy" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a><a href="https://www.instagram.com/barnz_d_tekguy/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true"><use href="#instagram"/></svg></a><a href="https://www.facebook.com/BarnzFx/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg aria-hidden="true"><use href="#facebook"/></svg></a><a href="https://x.com/AbaBarnz" target="_blank" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true"><use href="#x"/></svg></a></div><a href="#top">Back to top ↑</a></footer>
-<dialog id="beta" aria-labelledby="beta-title"><div class="kicker">Beta Marketing Nigeria</div><h3 id="beta-title">Following a referral</h3><p>When a buyer follows a realtor’s personal link, the platform connects that enquiry to the referring agent. The realtor dashboard shows referral activity, while the admin team handles accounts, commissions and enquiries.</p><p>I used Next.js and Supabase to separate public property browsing from private realtor and administrator workflows.</p><a href="https://www.betamarketingnigerialtd.com/">Explore the public website ↗</a></dialog>
 <dialog id="bot" aria-labelledby="bot-title"><div class="kicker">AI automation</div><h3 id="bot-title">When to hand over</h3><p>The assistant uses business information such as service descriptions and pricing. If an enquiry needs a person, the workflow passes the conversation to the team and pauses automated replies.</p><p>Try asking my assistant what goes into a website quote. Use an example and keep private details out of the chat.</p><a target="_blank" rel="noopener" href="https://barnz-autoresponder.ababarnz.workers.dev/chat/barnz">Open the assistant ↗</a></dialog>
-<dialog id="check" aria-labelledby="check-title"><div class="kicker">SICC · Interactive sample</div><h3 id="check-title">Sunday check-in</h3><p>This example shows the staff view after a QR scan. Choose a fictional attendee to mark them present. No real records are used or saved.</p>
-<strong id="count" aria-live="polite">0 of 3 checked in</strong><div id="roster"><button>Ada James</button><button>Emeka Cole</button><button>Bisi Thomas</button></div><button id="reset">Reset demo</button></dialog>
 </body></html>
 

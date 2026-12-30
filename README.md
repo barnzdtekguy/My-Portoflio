@@ -7,11 +7,11 @@ This is a static site. Vercel serves the repository root on the production branc
 ## Updating content
 
 - Edit index.html for the headline, contact details, form fields, project cards and dialogs. Keep private source code and real attendance data out of the public repository.
-- portfolio.css defines the colour palette, local typefaces, layout and responsive navigation. portfolio.js manages filters, dialogs and the fictional check-in demo.
+- portfolio.css defines the colour palette, local typefaces, layout and responsive navigation. portfolio.js manages filters, the assistant dialog and navigation.
 - The contact form uses FormSubmit. It may require recipient activation. Check delivery after changing the email address. WhatsApp and direct email are independent contact options.
 - The assistant runs on its own site. Check its link and the public Beta Property link when updating projects.
 - The solaris folder contains an interactive excerpt of [SOLARIS](https://github.com/barnzdtekguy/SOLARIS). Its Three.js dependency loads only on that page. Keep the bundled licence with the library.
-- assets/share.jpg is the 1200 × 630 social preview. assets/portrait.webp is the studio portrait. assets/abuja.webp comes from the Beta Property project. Font licences are in assets.
+- assets/share.jpg is the 1200 × 630 social preview. assets/portrait.webp is the studio portrait. The three assets/*-homepage.png images are full 1440 × 840 browser captures of the public Salem Africa, Beta Property and Salem Admin homepages. Refresh them from the signed-out sites with no page modifications. Font licences are in assets.
 
 ## Motion
 

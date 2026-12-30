@@ -133,7 +133,7 @@
   const visited=new WeakSet();
   const animatePreview=art=>{
     if(!enabled) return;
-    const target=art.querySelector('.mini-site,.board') || art;
+    const target=art;
     target.classList.remove('travelling');
     void target.offsetWidth;
     target.classList.add('travelling');
@@ -164,10 +164,10 @@
     });
     progress();
   }));
-  query('.chat,.attendance').forEach(n=>{
+  query('.chat').forEach(n=>{
     n.addEventListener('pointerenter',()=>{
-      if(!fine.matches || n.querySelectorAll('.bubble,.progress i').length===0) return;
-      const alreadyPlaying=[...n.querySelectorAll('.bubble,.progress i')].some(e=>e.getAnimations().length);
+      if(!fine.matches || n.querySelectorAll('.bubble').length===0) return;
+      const alreadyPlaying=[...n.querySelectorAll('.bubble')].some(e=>e.getAnimations().length);
       if(!alreadyPlaying) animatePreview(n);
     });
   });
