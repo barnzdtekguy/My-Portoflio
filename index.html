@@ -64,6 +64,17 @@
 <div class="heading"><h2>Selected work<span>.</span></h2><div class="filters" aria-label="Filter projects" role="group">
 <button data-filter="all" aria-pressed="true">All work</button><button data-filter="web" aria-pressed="false">Web</button><button data-filter="ai" aria-pressed="false">AI automation</button></div></div>
 <div class="grid">
+<article data-kind="web" id="fairypost">
+  <a class="art homepage" href="https://fairypost.baselinksng.com/" target="_blank" rel="noopener" aria-label="Try The Fairy Post invitation demo (opens in a new tab)">
+    <img src="assets/fairypost-homepage.png" width="1440" height="840" loading="lazy" decoding="async" alt="The Fairy Post invitation demo with a pink envelope and a gold seal you can tap to open">
+  </a>
+  <div class="info">
+    <div class="label">Event invitations · Access control</div>
+    <h3>The Fairy Post</h3>
+    <p>I built the RSVP and vendor check-in system. Planners approve vendors, and gate staff scan each worker’s QR pass on a phone.</p>
+    <div class="links"><a href="https://fairypost.baselinksng.com/" target="_blank" rel="noopener">Try the invitation demo ↗</a><button data-dialog="passes" aria-haspopup="dialog">How the passes work</button></div>
+  </div>
+</article>
 <article data-kind="web" id="salem">
   <a class="art homepage" href="https://salemafrica.org/" target="_blank" rel="noopener" aria-label="Visit Salem Africa (opens in a new tab)">
     <img src="assets/salem-homepage.png" width="1440" height="840" loading="lazy" decoding="async" alt="Salem International Christian Centre homepage with the congregation and the words “Raising God an army.”">
@@ -130,6 +141,14 @@
 <small>Delivered by FormSubmit. Please leave out passwords and private customer information.</small>
 </form></div></section>
 </main>
+<dialog id="passes" aria-labelledby="passes-title">
+  <div class="kicker">The Fairy Post</div>
+  <h3 id="passes-title">What if a vendor changes their team?</h3>
+  <p>Imagine a caterer sends a different server on event day. The original worker still has a screenshot of their QR pass.</p>
+  <p>I built the system so replacing a worker automatically revokes the old pass. The planner reviews the updated list, and gate staff can check the new worker’s pass on a phone.</p>
+  <p>I used Node.js and PostgreSQL for access control and tested simultaneous scans, checkout and re-entry.</p>
+  <a href="https://fairypost.baselinksng.com/" target="_blank" rel="noopener">Try the guest invitation demo ↗</a>
+</dialog>
 <footer class="wrap"><span>© <span id="year"></span> Barnabas Aba</span><div class="social-links" aria-label="Social media"><a href="https://www.linkedin.com/in/barnabas-aba-152843290/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#linkedin"/></svg></a><a href="https://github.com/barnzdtekguy" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a><a href="https://www.instagram.com/barnz_d_tekguy/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg aria-hidden="true"><use href="#instagram"/></svg></a><a href="https://www.facebook.com/BarnzFx/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg aria-hidden="true"><use href="#facebook"/></svg></a><a href="https://x.com/AbaBarnz" target="_blank" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true"><use href="#x"/></svg></a></div><a href="#top">Back to top ↑</a></footer>
 <dialog id="bot" aria-labelledby="bot-title"><div class="kicker">AI automation</div><h3 id="bot-title">When to hand over</h3><p>The assistant uses business information such as service descriptions and pricing. If an enquiry needs a person, the workflow passes the conversation to the team and pauses automated replies.</p><p>Try asking my assistant what goes into a website quote. Use an example and keep private details out of the chat.</p><a target="_blank" rel="noopener" href="https://barnz-autoresponder.ababarnz.workers.dev/chat/barnz">Open the assistant ↗</a></dialog>
 </body></html>

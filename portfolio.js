@@ -25,7 +25,13 @@ function filter(kind) {
   all('[data-kind]').forEach(card => card.hidden = kind !== 'all' && card.dataset.kind !== kind);
 }
 all('[data-filter]').forEach(b => b.onclick = () => filter(b.dataset.filter));
-window.addEventListener('hashchange',()=>{if(location.hash==='#assistant')filter('all')});
+window.addEventListener('hashchange',()=>{
+  const project = document.getElementById(location.hash.slice(1));
+  if (project?.matches('article[data-kind][hidden]')) {
+    filter('all');
+    project.scrollIntoView();
+  }
+});
 all('dialog').forEach(d=>{
   const close = document.createElement('button');
   close.className='close';close.setAttribute('aria-label','Close');close.textContent='×';

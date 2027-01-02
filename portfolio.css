@@ -79,14 +79,13 @@ article{border:1px solid #243051;border-radius:18px;overflow:hidden;background:#
 .homepage img{display:block;width:100%;height:auto}
 .homepage:focus-visible{outline-offset:-4px}
 @media(min-width:801px){
- .grid:has(#assistant:not([hidden])) #salem{grid-column:1/-1;display:grid;grid-template-columns:56% 44%;align-items:center}
- #salem .info{min-width:0}
- #salem .links{margin-top:0}
+ .grid:has(#assistant[hidden]) #fairypost{grid-column:1/-1;display:grid;grid-template-columns:56% 44%;align-items:center}
+ #fairypost .info{min-width:0}
 }
 @media(min-width:801px) and (max-width:1080px){
- .grid:has(#assistant:not([hidden])) #salem{grid-template-columns:51% 49%}
- #salem .info{padding:20px}
- #salem .info p{font-size:15px;margin-bottom:16px}
+ .grid:has(#assistant[hidden]) #fairypost{grid-template-columns:51% 49%}
+ #fairypost .info{padding:20px}
+ #fairypost .info p{font-size:15px;margin-bottom:16px}
 }
 .chat{flex-direction:column;gap:2cqw;background:radial-gradient(ellipse at bottom left,#145cc7,transparent 63%),linear-gradient(120deg,#0b2d80,#070e31)}
 .bubble{font-size:2.62cqw;max-width:65%;padding:2cqw 3cqw;border-radius:3cqw;line-height:1.45}
